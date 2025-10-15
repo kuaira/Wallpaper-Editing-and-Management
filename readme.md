@@ -20,8 +20,8 @@
 ##  快速开始
 ### 安装依赖
 ```bash
-git clone https://github.com/你的用户名/MatrixHardwareMonitor.git
-cd MatrixHardwareMonitor
+git clone https://github.com/kuaira/Wallpaper-Editing-and-Management.git
+cd Wallpaper-Editing-and-Management
 pip install -r requirements.txt
 
 ```连接副屏
